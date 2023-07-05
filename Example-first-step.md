@@ -7,7 +7,7 @@
 1. Do `pip install raspberry-control`
 2. Create a file named `main.py`
 3. in main.py copy this code 
-
+> 
     import raspberrypi_control # import package for raspberrypi controlling over ssh  
     import os # Put import here they are take and install to the raspberrypi file.  
     import time  
@@ -21,28 +21,24 @@
     def test():  
         print("Hello RaspBerryPi")  
         return "finished"  
-      
-      
-    @rp.raspberry_command() # run code and you're raspberrypi. If the raspberrypi was not find it's will be run in local  
-    def other():  
-        global i  
-        print("Hello RaspBerryPi h")  
-        th = 0  
-        print(i)  
-        os.system("echo Hello World")  
-        while True:  
-            th = th + 1  
-            if th == 30:  
-                time.sleep(0.1)  
-                break  
-        return th  
-      
+   
+    def testl():
+        print("Hello world")
+        return "finished"
+   
+
+     
+
       
     if __name__ == "__main__": # put all you're code to run at start here. Because if not the code will be run 2 time  
         rp.raspberrypi().set_raspberry_info("username here", "password here") # set login info here
-        rp.raspberrypi().set_preparation("192.168.0.10", 8, 1) # config locator for the raspberrypi  
+        rp.raspberrypi().set_preparation("192.168.0.10", 9, 1) # config locator for the raspberrypi  
         rp.raspberrypi().local("192.168.0.10") # set the start ip set in the line in the top  
         rp.config("main") # file name if this file (no .py)  
-        rp.run_command("Hello World",True) # true is for if console ouput is print or no
-        print(test())  
-        print(other()) # you can get the output after
+        print(test())
+        print(testl())
+
+
+> At login info put the login for the raspberrypi with username and password
+
+> At set_preparation and local set correct parm you can try with the default
