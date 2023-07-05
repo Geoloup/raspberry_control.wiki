@@ -1,1 +1,1 @@
-Raspberry_control is made by Geoloup under MIT licence_
+Raspberry_control is made by Geoloup under MIT licence
